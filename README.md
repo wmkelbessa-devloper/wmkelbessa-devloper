@@ -1,42 +1,43 @@
 # Hi, I'm a Data Analytics & Technology Professional 👋
 
-I bring together an academic background, professional experience in teaching, research, and laboratory environments, and growing technical expertise in software development and data analytics.
+I am a multidisciplinary professional with an academic background in Agriculture, more than 10 years of combined experience in teaching, research, and laboratory environments, and professional training in software development and quality assurance.
 
-With Bachelor's and Master's degrees in Agriculture, additional postgraduate education, and technical certifications in MERN Stack Development, Quality Assurance, and EKG, I am building on my multidisciplinary experience to solve real-world problems through technology and data.
+I am building on my academic and professional experience to develop practical technology solutions, analyze data, and solve real-world problems.
 
 My interests include Python development, data analytics, healthcare analytics, software quality assurance, AI, and automation.
 
-## 🎓 Education & Academic Background
+## 🎓 Education
 
-- Bachelor's Degree in Agriculture
-- Master's Degree in Agriculture
-- Postgraduate Diploma
+- **Master's Degree in Agriculture** — Hawassa University, Ethiopia
+- **Bachelor's Degree in Agriculture** — Hawassa University, Ethiopia
+- **Postgraduate Diploma** — Lincoln University, New Zealand
 
-## 🏅 Professional Certifications
+## 🏅 Technical Certifications
 
-- MERN Stack Development Certificate
-- Quality Assurance (QA) Analyst Certificate
-- EKG Certificate
+- **MERN Stack Development Certificate** — Evangadi Tech
+- **QA Analyst Certificate** — Evangadi Tech
 
 ## 💼 Professional Experience
 
-My professional background includes experience in:
+**More than 10 years of combined experience in teaching, research, and laboratory work.**
 
-- **Teaching & Education:** Instruction, knowledge sharing, and supporting learning.
-- **Research:** Research activities, information analysis, documentation, and evidence-based work.
-- **Laboratory Work:** Laboratory operations, technical procedures, data recording, and attention to accuracy.
+My professional experience includes:
 
-These experiences have strengthened my analytical thinking, problem-solving, communication, documentation, and quality-focused approach.
+- **Teaching:** Instruction, knowledge sharing, communication, and supporting learning.
+- **Research:** Research activities, data collection, analysis, documentation, and evidence-based problem-solving.
+- **Laboratory Experience:** Laboratory procedures, technical operations, data recording, accuracy, and quality-focused work.
 
-## 🚀 Featured Data Analytics Project
+This background has strengthened my analytical thinking, attention to detail, problem-solving, research capabilities, and ability to work with complex information.
+
+## 🚀 Featured Project
 
 ### Oregon Health & Disability Data Analytics
 
-A practical project exploring Oregon county population forecasts, disability estimates, and developmental disability residential service vacancies.
+A practical data analytics project exploring Oregon county population forecasts, disability estimates, and developmental disability residential service vacancies.
 
 **Project highlights:**
 - Analyzed county-level population forecasts from 2025 to 2035.
-- Examined disability estimates across counties and age groups.
+- Examined disability estimates across Oregon counties and age groups.
 - Cleaned and analyzed residential vacancy data.
 - Built an Excel analytics workbook with 11 worksheets and 8 charts.
 - Documented data quality, limitations, sources, and findings.
@@ -51,14 +52,15 @@ A practical project exploring Oregon county population forecasts, disability est
 
 ## 🛠️ Technical Skills
 
-**Programming & Data Analytics**
+**Data Analytics**
 - Python
 - pandas
 - Data cleaning and analysis
 - Excel and openpyxl
+- Matplotlib and data visualization
 
 **Software Development**
-- MERN Stack fundamentals
+- MERN Stack
 - JavaScript
 - Git and GitHub
 
@@ -66,30 +68,34 @@ A practical project exploring Oregon county population forecasts, disability est
 - Software testing fundamentals
 - Quality assurance principles
 
-**Data Visualization**
-- Matplotlib
-- Excel charts
-- Data storytelling
+**Tools**
+- Visual Studio Code
+- Jupyter Notebook
 
-## 📚 Currently Developing
+## 📚 Currently Learning
 
-- Python programming and automation
+- Advanced Python programming
 - SQL and database management
-- Advanced data analytics
+- Data analytics and statistics
 - AI and machine learning
-- Software development and testing
+- Automation and software development
 
-## 🎯 Professional Direction
+## 🎯 Professional Interests
 
-I am focused on combining my academic and professional experience with technology to contribute to data analytics, research, healthcare analytics, quality assurance, and software development projects.
+I am interested in opportunities where I can combine my academic background, research experience, analytical abilities, and technical skills to contribute to:
 
-I believe in continuous learning, practical problem-solving, and building technology that creates meaningful impact.
+- Data Analytics and Business Intelligence
+- Research and Public-Sector Analytics
+- Healthcare Data Analytics
+- Software Quality Assurance
+- Python Development and Automation
+- AI and Technology Solutions
 
 ## 🤝 Connect With Me
 
-- GitHub: [@wmkelbessa-devloper](https://github.com/wmkelbessa-devloper)
-- LinkedIn: https://www.linkedin.com/in/wondumk/
+- **GitHub:** [@wmkelbessa-devloper](https://github.com/wmkelbessa-devloper)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/wondumk/)
 
 ---
 
-*Combining academic knowledge, professional experience, and technology to solve real-world problems.*
+*Combining more than a decade of professional experience with research, data, and technology to solve real-world problems.*

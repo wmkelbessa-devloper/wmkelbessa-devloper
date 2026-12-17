@@ -1,18 +1,65 @@
+# Hi, I'm a Data Analytics & Python Developer 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/feed/) 
+I'm building practical skills in **Python, data analytics, data visualization, and automation** by developing real-world projects.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![ReScript](https://img.shields.io/badge/rescript-%2314162c?style=for-the-badge&logo=rescript&logoColor=e34c4c) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=wmkelbessa-devloper&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=wmkelbessa-devloper&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=wmkelbessa-devloper&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+My focus is transforming public data into meaningful insights that help people and organizations make better decisions.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=wmkelbessa-devloper&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 🚀 Featured Project
+
+### Oregon Health & Disability Data Analytics
+
+A data analytics project exploring Oregon county population forecasts, disability estimates, and residential service vacancies.
+
+**Key work:**
+- Analyzed county-level population forecasts from 2025 to 2035.
+- Examined disability estimates across Oregon counties and age groups.
+- Cleaned and analyzed developmental disability residential vacancy data.
+- Built an Excel analytics workbook with 11 worksheets and 8 charts.
+- Documented data quality, limitations, sources, and findings.
+
+**Technologies:** Python, pandas, Excel, openpyxl, Matplotlib, Git, and GitHub.
+
+🔗 [View Project on GitHub](https://github.com/wmkelbessa-devloper/oregon-health-disability-analysis)
+
+📊 [View Excel Analytics Workbook](https://github.com/wmkelbessa-devloper/oregon-health-disability-analysis/blob/main/outputs/oregon_health_disability_analytics.xlsx)
+
+📄 [Read Project Case Study](https://github.com/wmkelbessa-devloper/oregon-health-disability-analysis/blob/main/docs/case_study.md)
+
+## 🛠️ Technical Skills
+
+**Programming & Data**
+- Python
+- pandas
+- Data cleaning and analysis
+- Excel and openpyxl
+
+**Visualization**
+- Matplotlib
+- Excel charts
+- Data storytelling
+
+**Tools**
+- Visual Studio Code
+- Git and GitHub
+- Jupyter Notebook
+
+## 📚 Currently Learning
+
+- Python programming
+- Data analytics and statistics
+- SQL and databases
+- Data visualization
+- AI and automation
+
+## 🎯 My Goal
+
+To become a skilled data analyst and AI software developer by building practical projects, solving real problems, and continuously improving my technical skills.
+
+## 🤝 Connect With Me
+
+- GitHub: [@wmkelbessa-devloper](https://github.com/wmkelbessa-devloper)
+- LinkedIn: https://www.linkedin.com/in/wondumk/
 
 ---
-[![](https://komarev.com/ghpvc/?username=wmkelbessa-devloper&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*Learning by building. Growing through real-world projects.*

@@ -31,6 +31,8 @@ This background has strengthened my analytical thinking, attention to detail, pr
 
 ## 🚀 Featured Project
 
+📊 **Tableau Dashboard:** https://public.tableau.com/app/profile/wondu.kelbessa/viz/TableauDay1-FirstChart/Dashboard1a
+Interactive dashboard with filters, parameters, percent-of-total, and average reference line.
 ### Oregon Health & Disability Data Analytics
 
 A practical data analytics project exploring Oregon county population forecasts, disability estimates, and developmental disability residential service vacancies.
@@ -58,6 +60,8 @@ A practical data analytics project exploring Oregon county population forecasts,
 - Data cleaning and analysis
 - Excel and openpyxl
 - Matplotlib and data visualization
+- SQL
+- Tableau
 
 **Software Development**
 - MERN Stack
@@ -75,7 +79,6 @@ A practical data analytics project exploring Oregon county population forecasts,
 ## 📚 Currently Learning
 
 - Advanced Python programming
-- SQL and database management
 - Data analytics and statistics
 - AI and machine learning
 - Automation and software development
